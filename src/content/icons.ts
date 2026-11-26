@@ -42,6 +42,8 @@ import {
   SiVite,
   SiGit,
   SiRedux,
+  SiClaude,
+  SiSentry
 } from "react-icons/si";
 
 import {
@@ -96,6 +98,8 @@ export const iconLibrary: Record<string, IconType> = {
   "tree-structure": PiTreeStructureDuotone,
   puzzle: PiPuzzlePieceDuotone,
   lightning: PiLightningDuotone,
+  claude: SiClaude,
+  sentry: SiSentry
 };
 
 export type IconLibrary = typeof iconLibrary;

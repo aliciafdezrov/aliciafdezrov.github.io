@@ -71,7 +71,17 @@ export const info = {
   experience: {
     jobs: [
       {
-        role: "Senior Frontend Developer",
+        role: "Senior Frontend Engineer",
+        date: "June 2026 - Present",
+        company: "Abacum",
+        keyContributions: [
+          "Develop and maintain a React/TypeScript SPA, using an AI-native workflow built on Claude Code.",
+          "Built custom skills, subagents and hooks, and integrated MCP servers (e.g. Notion, Figma, Sentry, Atlassian) into daily workflows to automate code review, testing, refactors and documentation.",
+          "Set up conventions for AI-assisted development (CLAUDE.md, reusable skills, quality guardrails) so generated code stays consistent and well tested.",
+        ],
+      },
+      {
+        role: "Senior Frontend Engineer",
         date: "May 2022 - Present",
         company: "IriusRisk",
         keyContributions: [
@@ -84,7 +94,7 @@ export const info = {
         ],
       },
       {
-        role: "Frontend Developer",
+        role: "Frontend Engineer",
         date: "Apr 2020 - May 2022",
         company: "ITRS Group",
         keyContributions: [
@@ -94,7 +104,7 @@ export const info = {
         ],
       },
       {
-        role: "FullStack Developer",
+        role: "FullStack Engineer",
         date: "Jan 2018 - Apr 2020",
         company: "GSL",
         keyContributions: [
@@ -182,12 +192,25 @@ export const info = {
       description: "",
     },
     {
+      category: "AI-assisted development",
+      values: [
+        { name: "Claude code", icon: "claude" },
+        { name: "agent skills", icon: "" },
+        { name: "subagents", icon: "" },
+        { name: "MCP", icon: "" },
+        { name: "prompt engineering", icon: "" },
+        { name: "workflow automation", icon: "" },
+      ],
+      description: "",
+    },
+    {
       category: "Other tools",
       values: [
         { name: "Git", icon: "git" },
         { name: "CI/CD pipelines", icon: "" },
         { name: "Figma", icon: "figma" },
         { name: "Micro-Frontend (Webpack Module Federation)", icon: "" },
+        { name: "Sentry", icon: "sentry" },
       ],
       description: "",
     },
